@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Kabir’s Fun Favorites</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #e0f7fa;
+      padding: 20px;
+    }
+    h1 {
+      color: #ff5722;
+    }
+    .box {
+      background-color: #fff3e0;
+      border: 2px solid #ff9800;
+      padding: 10px;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎈 Kabir’s Fun Favorites 🎈</h1>
+  <div class="box" id="objectBox"></div>
+  <div class="box" id="arrayBox"></div>
+  <div class="box" id="joinedBox"></div>
+  <div class="box" id="poppedBox"></div>
+
+  <script>
+    // 🧠 Object of favorites
+    var favorites = {
+      snack: "🥜 Cashews",
+      game: "🎮 Alsphat Lengends Unite",
+      artist: "Eminem"
+    };
+
+    // 🎨 Array of colors
+    var colors = ["🔵 Blue", "🔴 Red", "⚫ Black", "🟠 Orange"];
+
+    // Display object values
+    document.getElementById("objectBox").innerHTML = 
+      "<strong>Favorites:</strong><br>" +
+      "Snack: " + favorites.snack + "<br>" +
+      "Game: " + favorites["game"] + "<br>" +
+      "Artist: " + favorites.artist;
+
+    // Display array values
+    document.getElementById("arrayBox").innerHTML = 
+      "<strong>Top Colors:</strong><br>" +
+      "First: " + colors[2] + "<br>" +
+      "Second: " + colors[1];
+
+    // Join array
+    document.getElementById("joinedBox").innerHTML = 
+      "<strong>All Colors:</strong><br>" +
+      colors.join(" | ");
+
+    // Pop last color
+    var lastColor = colors.pop();
+    document.getElementById("poppedBox").innerHTML = 
+      "<strong>Popped Color:</strong><br>" +
+      lastColor;
+  </script>
+</body>
+</html>
